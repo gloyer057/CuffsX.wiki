@@ -1,4 +1,6 @@
-[FAQ](FAQ)
-[Commands](Commands)
-[Mechanics](Mechanics)
-[Permissions](Permissions)
+# Wiki pages
+
+- [FAQ](FAQ)
+- [Commands](Commands)
+- [Mechanics](Mechanics)
+- [Permissions](Permissions)
